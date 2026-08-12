@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery | CodeAlpha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>My Image Gallery</h1>
+        <p>CodeAlpha Frontend Development Internship</p>
+    </header>
+
+    <section class="gallery-section">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="travel">Travel</button>
+            <button class="filter-btn" data-category="animals">Animals</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/nature1.jpg" alt="Nature">
+                <div class="overlay">
+                    <h3>Beautiful Nature</h3>
+                    <button onclick="openLightbox(0)">View</button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="images/travel1.jpg" alt="Travel">
+                <div class="overlay">
+                    <h3>Travel Adventure</h3>
+                    <button onclick="openLightbox(1)">View</button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="images/animal1.jpg" alt="Animal">
+                <div class="overlay">
+                    <h3>Wildlife</h3>
+                    <button onclick="openLightbox(2)">View</button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/nature2.jpg" alt="Nature">
+                <div class="overlay">
+                    <h3>Mountain View</h3>
+                    <button onclick="openLightbox(3)">View</button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="images/travel2.jpg" alt="Travel">
+                <div class="overlay">
+                    <h3>Beautiful Destination</h3>
+                    <button onclick="openLightbox(4)">View</button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="images/animal2.jpg" alt="Animal">
+                <div class="overlay">
+                    <h3>Wild Animal</h3>
+                    <button onclick="openLightbox(5)">View</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" onclick="closeLightbox()">&times;</button>
+
+        <button class="prev" onclick="previousImage()">&#10094;</button>
+
+        <img id="lightboxImage" src="" alt="Preview">
+
+        <button class="next" onclick="nextImage()">&#10095;</button>
+
+        <div class="image-title" id="imageTitle"></div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 CodeAlpha Frontend Development Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
